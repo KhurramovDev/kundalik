@@ -1,0 +1,241 @@
+/* App.css - Kundalik.com Klassik Interfeys Stillari */
+
+/* 1. Umumiy Sahifa Sozlamalari */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f4f6f9;
+}
+
+/* 2. Login Sahifasi Dizayni */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #e9ecef;
+}
+
+.login-box {
+  background: #ffffff;
+  padding: 35px;
+  width: 320px;
+  border-top: 5px solid #0056b3;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-box h2 {
+  margin: 0 0 10px 0;
+  color: #0056b3;
+  text-align: center;
+  font-size: 24px;
+}
+
+.login-box p {
+  font-size: 13px;
+  color: #6c757d;
+  text-align: center;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ced4da;
+  border-radius: 3px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.login-box input:focus {
+  border-color: #80bdff;
+  outline: none;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 11px;
+  background-color: #0056b3;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.login-box button:hover {
+  background-color: #004085;
+}
+
+/* 3. Ichki Panellar Layouti (Sidebar + Main Content) */
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #1e3a8a;
+  color: #ffffff;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-menu h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar-menu p {
+  margin: 0;
+  font-size: 13px;
+  color: #93c5fd;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.logout-btn {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 3px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #b91c1c;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background-color: #ffffff;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.main-content h2 {
+  margin-top: 0;
+  color: #212529;
+  border-bottom: 2px solid #dee2e6;
+  padding-bottom: 12px;
+  font-size: 22px;
+}
+
+/* 4. Formalar Dizayni (User qo'shish va Baholash) */
+.grade-form {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 30px;
+  max-width: 500px;
+}
+
+.grade-form h3 {
+  margin: 0 0 20px 0;
+  color: #495057;
+  font-size: 16px;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  width: 120px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #495057;
+}
+
+.form-group input, .form-group select {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #ced4da;
+  border-radius: 3px;
+  font-size: 14px;
+  background-color: #fff;
+}
+
+.submit-btn {
+  padding: 9px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 120px; /* Labelga moslab surish */
+  transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #218838;
+}
+
+/* 5. Klassik Kundalik/eMaktab Jadvallari */
+.classic-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.classic-table th, .classic-table td {
+  border: 1px solid #dee2e6;
+  padding: 12px;
+  text-align: left;
+}
+
+.classic-table th {
+  background-color: #0056b3;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.classic-table tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.classic-table tr:hover {
+  background-color: #f1f3f5;
+}
+
+/* Baholarni vizual ajratish */
+.text-red {
+  color: #dc3545;
+  font-weight: bold;
+  background-color: #fdf2f2;
+  text-align: center;
+  border-radius: 3px;
+  padding: 2px 6px;
+}
+
+.text-green {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 16px;
+}
